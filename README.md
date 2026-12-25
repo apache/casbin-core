@@ -138,7 +138,7 @@ https://casbin.apache.org/docs/role-managers
 ## Contributors
 
 This project exists thanks to all the people who contribute.
-<a href="https://github.com/casbin/casbin-core/graphs/contributors"><img src="https://opencollective.com/casbin-core/contributors.svg?width=890&button=false" /></a>
+<a href="https://github.com/casbin/casbin-core/graphs/contributors"><img src="https://contrib.rocks/image?repo=apache/casbin-core" /></a>
 
 ## Backers
 
